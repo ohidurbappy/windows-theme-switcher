@@ -1,5 +1,5 @@
 module ohidur.com/windows-theme-switcher
 
-go 1.16
+go 1.26.0
 
-require golang.org/x/sys v0.0.0-20211007075335-d3039528d8ac
+require golang.org/x/sys v0.51.0
